@@ -8,6 +8,7 @@ What is an API gateway?
 * An API gateway sits between clients and services. 
 * It acts as a reverse proxy, routing requests from clients to services. 
 * It may also perform various cross-cutting tasks such as authentication, SSL termination, and rate limiting. 
+![image](https://github.com/tmasabari/CloudPatterns/assets/3268355/c48d2e4b-77ff-4016-965f-7d768a5b6da9)
 
 There are some potential problems with exposing services directly to clients:
 
